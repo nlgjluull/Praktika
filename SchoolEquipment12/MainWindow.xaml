@@ -1,0 +1,190 @@
+<Window x:Class="SchoolEquipment12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SchoolEquipment12"
+        mc:Ignorable="d"
+        Title="School Equipment" Height="520" Width="960"
+        WindowStartupLocation="CenterScreen"
+        Background="#0F172A">
+    <Window.Resources>
+       
+        <SolidColorBrush x:Key="AccentBrush" Color="#38BDF8" />
+        <SolidColorBrush x:Key="AccentBrushDark" Color="#0EA5E9" />
+        <SolidColorBrush x:Key="CardBackgroundBrush" Color="#111827" />
+        <SolidColorBrush x:Key="CardBorderBrush" Color="#1F2937" />
+
+        <!-- Navigation button style -->
+        <Style x:Key="NavButtonStyle" TargetType="Button">
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Background" Value="Transparent" />
+            <Setter Property="BorderBrush" Value="Transparent" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="Padding" Value="16 10" />
+            <Setter Property="Margin" Value="0 4" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="border"
+                                CornerRadius="6"
+                                Background="{TemplateBinding Background}">
+                            <ContentPresenter VerticalAlignment="Center"
+                                              Margin="4,0" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="#1F2937" />
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="border" Property="Background" Value="#111827" />
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Opacity" Value="0.6" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="230" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- Left navigation panel -->
+        <Border Grid.RowSpan="2"
+                Background="#020617">
+            <Grid Margin="20 24">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <!-- Logo / app name -->
+                <StackPanel Orientation="Vertical">
+                    <TextBlock Text="Школьное"
+                               FontSize="20"
+                               FontWeight="Bold"
+                               Foreground="White" />
+                    <TextBlock Text="Оборудование"
+                               FontSize="20"
+                               FontWeight="Bold"
+                               Foreground="{StaticResource AccentBrush}" />
+                    <TextBlock Text="Панель управления"
+                               Margin="0,6,0,0"
+                               FontSize="11"
+                               Foreground="#9CA3AF" />
+                </StackPanel>
+
+                
+                <StackPanel Grid.Row="2"
+                            Margin="0,8,0,0">
+                   
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="EmployeesButton_Click">
+                        <TextBlock Text="Сотрудники" />
+                    </Button>
+
+                    <Button x:Name="UsersButton"
+                            Style="{StaticResource NavButtonStyle}"
+                            Click="UsersButton_Click">
+                        <TextBlock Text="Пользователи" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="InventoryButton_Click">
+                        <TextBlock Text="Инвентарь" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="CategoriesButton_Click">
+                        <TextBlock Text="Категория оборудования" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="SuppliersButton_Click">
+                        <TextBlock Text="Поставщики" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="ManufacturersButton_Click">
+                        <TextBlock Text="Производители" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="LocationsButton_Click">
+                        <TextBlock Text="Текущее местоположение" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="OfficeButton_Click">
+                        <TextBlock Text="Кабинеты" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="MaintenanceLogButton_Click">
+                        <TextBlock Text="Журнал обслуживания" />
+                    </Button>
+
+                    <Button Style="{StaticResource NavButtonStyle}"
+                            Click="TypesButton_Click">
+                        <TextBlock Text="Типы оборудования" />
+                    </Button>
+                </StackPanel>
+
+                <!-- Footer text -->
+                <TextBlock Grid.Row="3"
+                           Margin="0,16,0,0"
+                           Text="Выберите таблицу для просмотра информации"
+                           Foreground="#4B5563"
+                           FontSize="11"
+                           TextWrapping="Wrap" />
+            </Grid>
+        </Border>
+
+        <!-- Top header -->
+        <Border Grid.Column="1"
+                Grid.Row="0"
+                Background="#020617"
+                BorderBrush="#111827"
+                BorderThickness="0,0,0,1">
+            <DockPanel Margin="20,18">
+                <StackPanel DockPanel.Dock="Left">
+                    <TextBlock Text="Приборная панель"
+                               FontSize="18"
+                               FontWeight="SemiBold"
+                               Foreground="White" />
+                    
+                </StackPanel>
+            </DockPanel>
+        </Border>
+
+        <!-- Main content area -->
+        <Border Grid.Column="1"
+                Grid.Row="1"
+                Margin="20"
+                Background="{StaticResource CardBackgroundBrush}"
+                CornerRadius="12"
+                BorderBrush="{StaticResource CardBorderBrush}"
+                BorderThickness="1"
+                Padding="12">
+            <Frame x:Name="MFrame"
+                   NavigationUIVisibility="Hidden"
+                   Background="Transparent" />
+        </Border>
+    </Grid>
+</Window>

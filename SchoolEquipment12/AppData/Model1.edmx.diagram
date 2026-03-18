@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="8d2463a2b4694fadb964f323fa7c0fd3" Name="Diagram1" ZoomLevel="64">
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Categories" Width="1.5" PointX="0.75" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Employees" Width="1.5" PointX="5.25" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Inventory" Width="1.5" PointX="5.25" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Locations" Width="1.5" PointX="7.5" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.MaintenanceLog" Width="1.5" PointX="10.5" PointY="4.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Manufacturers" Width="1.5" PointX="3" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Office" Width="1.5" PointX="5.25" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Suppliers" Width="1.5" PointX="8.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Types" Width="1.5" PointX="3" PointY="4.625" IsExpanded="true" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK__Types__CategoryI__236943A5" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK_Locations_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK__Inventory__Manuf__2CF2ADDF" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK__Inventory__TypeI__2BFE89A6" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK_Locations_Inventory" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK_MaintenanceLog_Inventory" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK_Locations_Office" ManuallyRouted="false" />
+        <AssociationConnector Association="SchoolEquipmentModel.FK_MaintenanceLog_Suppliers" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="SchoolEquipmentModel.Users" Width="1.5" PointX="9.5" PointY="8.625" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

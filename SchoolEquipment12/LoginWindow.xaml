@@ -1,0 +1,79 @@
+<Window x:Class="SchoolEquipment12.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Вход в систему"
+        Height="380"
+        Width="480"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="#0F172A">
+
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="16" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="Школьное оборудование"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="White" />
+            <TextBlock Text="Авторизация пользователя"
+                       Margin="0,6,0,0"
+                       FontSize="12"
+                       Foreground="#9CA3AF" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="2"
+                    Margin="0,8,0,0">
+            <TextBlock Text="Логин"
+                       Margin="0,0,0,4"
+                       Foreground="#E5E7EB" />
+            <TextBox x:Name="LoginTextBox"
+                     Height="28"
+                     Background="#020617"
+                     Foreground="White"
+                     BorderBrush="#1F2937"
+                     BorderThickness="1"
+                     Padding="4" />
+
+            <TextBlock Text="Пароль"
+                       Margin="0,12,0,4"
+                       Foreground="#E5E7EB" />
+            <PasswordBox x:Name="PasswordBox"
+                         Height="28"
+                         Background="#020617"
+                         Foreground="White"
+                         BorderBrush="#1F2937"
+                         BorderThickness="1"
+                         Padding="4" />
+
+            <TextBlock Text="Введите пароль"
+                       Margin="0,6,0,0"
+                       FontSize="11"
+                       Foreground="#6B7280" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="3"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,16,0,0">
+            <Button x:Name="GuestButton"
+                    Content="Войти как гость"
+                    Margin="0,0,8,0"
+                    Padding="10 4"
+                    Click="GuestButton_Click" />
+            <Button x:Name="LoginButton"
+                    Content="Войти"
+                    Padding="10 4"
+                    Click="LoginButton_Click" />
+        </StackPanel>
+    </Grid>
+</Window>
+

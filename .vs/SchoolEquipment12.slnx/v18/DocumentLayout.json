@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|c:\\users\\\u0430\u043B\u044C\u0431\u0438\u043D\u0430\\desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\userspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\userspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|c:\\users\\\u0430\u043B\u044C\u0431\u0438\u043D\u0430\\desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|c:\\users\\\u0430\u043B\u044C\u0431\u0438\u043D\u0430\\desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\inventorypage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\inventorypage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\maintenancelogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\maintenancelogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\typespage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\typespage1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\categoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\categoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\categoriespage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\categoriespage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\maintenancelogpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\maintenancelogpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\employerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\employerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\locationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\locationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\manufacturerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\manufacturerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\officepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\officepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\appdata\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\appdata\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\appdata\\datagridheaderlocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\appdata\\datagridheaderlocalizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\pages\\locationspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\pages\\locationspage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\schoolequipment12\\appdata\\nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08CEF9E9-B360-4DCF-B891-E65396D11A77}|SchoolEquipment12\\SchoolEquipment12.csproj|solutionrelative:schoolequipment12\\appdata\\nav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\MainWindow.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T18:33:58.422Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\UsersPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\UsersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\UsersPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\UsersPage.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:50:39.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\UsersPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\UsersPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\UsersPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\UsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T14:50:22.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoriesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\CategoriesPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\CategoriesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\CategoriesPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\CategoriesPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwCoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:41:53.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\SuppliersPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\SuppliersPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-04T21:45:41.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\LoginWindow.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-04T22:13:40.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\InventoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\InventoryPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\InventoryPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\InventoryPage.xaml.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAnwAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:02:37.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:13:13.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MaintenanceLogPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T14:41:27.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TypesPage1.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\TypesPage1.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\TypesPage1.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\TypesPage1.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\TypesPage1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T14:53:54.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\CategoriesPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\CategoriesPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\CategoriesPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\CategoriesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T18:39:15.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InventoryPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\InventoryPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\InventoryPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\InventoryPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\InventoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T14:35:49.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\EmployersPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\EmployersPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\EmployersPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\EmployersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-02T18:39:34.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LocationsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\LocationsPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\LocationsPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\LocationsPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\LocationsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T14:36:13.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OfficePage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\OfficePage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\OfficePage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\OfficePage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\OfficePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T18:38:51.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ManufacturersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\ManufacturersPage.xaml",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\ManufacturersPage.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\ManufacturersPage.xaml",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\ManufacturersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T18:42:22.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SuppliersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\SuppliersPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\SuppliersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\SuppliersPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\SuppliersPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:06:45.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MaintenanceLogPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\MaintenanceLogPage.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:08:29.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\Connection.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\AppData\\Connection.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\Connection.cs",
+              "RelativeToolTip": "SchoolEquipment12\\AppData\\Connection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T18:26:43.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DataGridHeaderLocalizer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\DataGridHeaderLocalizer.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\AppData\\DataGridHeaderLocalizer.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\DataGridHeaderLocalizer.cs",
+              "RelativeToolTip": "SchoolEquipment12\\AppData\\DataGridHeaderLocalizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:38:16.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LocationsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\LocationsPage.xaml.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\Pages\\LocationsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\Pages\\LocationsPage.xaml.cs",
+              "RelativeToolTip": "SchoolEquipment12\\Pages\\LocationsPage.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA1wBcAAAA2AAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC8SURBVDhPY0AHeq0n/p\u002B4/fo/lEs6AGmWrzkKNqSrq\u002Bu/goLC/9raWpwGMoIUP/zwC8pFAHkBNoaHLdaMIAP8/f0ZGBkZGSZMmMAIlcYNkF0A4oMMANH5\u002Bfn/CwoKCHsNPQxABrx48YI4Q0B\u002BhjLhABYOyBgqhQnwSkIBuhomKE02GDWA2gbw8PAw3Lp1C2dUguSkpKSgPAhASdtLliz5P23aNIZnz55BRVAByIKKigqGmJgYwnmCOMDAAAAA/l8uuZJFNgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-03T15:08:25.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Nav.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\Nav.cs",
+              "RelativeDocumentMoniker": "SchoolEquipment12\\AppData\\Nav.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u044C\u0431\u0438\u043D\u0430\\Desktop\\\u043D\u0430\u0432\u0441\u044F\u043A\\SchoolEquipment12\\AppData\\Nav.cs",
+              "RelativeToolTip": "SchoolEquipment12\\AppData\\Nav.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACySURBVDhPYxgFEHDjxY3/Xqvc/wtO5P1vvdji/40X1/9DpcBg3rm5cD4yGw6sF5v/bz7UAJZoAtIgw8ASUAAyGMpEYYMAI4gACb7P/wxmg4DuXM3/l5OvM4JsKz5cABVFBa6y7gyrgtZA9KCbig7wuYAJSpMNsBoA8gKIBnkBZiOIRmaHrQtBuMQTGGjNhxvBAk1AGhQTYAkoQHY2MhsOQNFotcgcbIPnSjfSo3FEAwYGAA95Yu3hOJS9AAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-02T18:30:23.936Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
